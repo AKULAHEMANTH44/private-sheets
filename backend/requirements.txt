@@ -1,0 +1,2 @@
+# Zero external Python packages required.
+# backend/app.py runs strictly on the Python 3 standard library with no API keys.

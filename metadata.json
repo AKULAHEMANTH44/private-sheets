@@ -1,0 +1,6 @@
+{
+  "name": "Gatebook",
+  "description": "Event check-in kiosk and attendee roster backed by Google Sheets with instant search, arrival timestamps, live counters, offline caching, and multi-device sync.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
