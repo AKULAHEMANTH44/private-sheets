@@ -154,3 +154,4 @@ When deploying to a new domain (such as `*.onrender.com` or a custom domain), Go
 - **OAuth tokens stay in memory only** — access tokens are never written to `localStorage` or `sessionStorage`.
 - **No AI API keys** — backend summaries and drafts run locally inside `backend/app.py`.
 - **Self-check-in privacy** — locked kiosk mode limits lookup results and hides guest emails and private notes.
+- my live app url is : https://private-sheets.onrender.com
