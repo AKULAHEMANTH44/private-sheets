@@ -61,6 +61,15 @@ export const googleSignIn = async (): Promise<{ user: User; accessToken: string 
     if (code === 'auth/popup-closed-by-user' || code === 'auth/cancelled-popup-request') {
       return null;
     }
+    if (code === 'auth/unauthorized-domain') {
+      const host = typeof window !== 'undefined' ? window.location.hostname : 'this domain';
+      throw new Error(
+        `Sign-in is blocked for "${host}". Add this domain in Firebase Console → Authentication → Settings → Authorized domains, then try again.`
+      );
+    }
+    if (code === 'auth/popup-blocked') {
+      throw new Error('Sign-in popup was blocked by your browser. Please allow popups for this site and try again.');
+    }
     throw err;
   } finally {
     isSigningIn = false;
